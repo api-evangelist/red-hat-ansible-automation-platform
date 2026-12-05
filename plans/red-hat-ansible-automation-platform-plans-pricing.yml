@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://www.redhat.com/en/technologies/management/ansible/pricing
+name: Red Hat Ansible Automation Platform API Plans
 sources:
 - https://www.redhat.com/en/technologies/management/ansible/pricing
 provenance:
@@ -34,7 +35,7 @@ plans:
   included_quota: 24x7 support; Maintenance and upgrades; Full access to Ansible Automation Platform built-in
     resources
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models: []
   units: []
