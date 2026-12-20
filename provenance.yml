@@ -66,465 +66,468 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/red-hat-ansible-automation-platform-access-policy-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-access-policy-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-activation-copy-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-activation-create-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-activation-instance-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-activation-read-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-activity-stream-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ad-hoc-command-detail-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ad-hoc-command-event-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ad-hoc-command-list-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ad-hoc-command-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ansible-ansible-namespace-metadata-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ansible-ansible-namespace-metadata-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ansible-collection-remote-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ansible-collection-remote-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-ansible-collection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-artifact-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-artifact-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-async-operation-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-audit-rule-detail-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-authenticator-associate-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-authenticator-disassociate-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-authenticator-map-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-client-configuration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-collection-import-detail-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-collection-one-shot-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-collection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-collection-version-docs-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-collection-version-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-collection-version-search-list-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-collection-version-search-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-current-user-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-current-user-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-distribution-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-entry-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-explanation-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-explanation-role-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-feature-flag-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-feedback-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-file-file-alternate-content-source-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-file-file-alternate-content-source-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-galaxy-login-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-galaxy-login-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-galaxy-namespace-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-galaxy-namespace-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-generation-playbook-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-generation-role-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-group-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-group-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-import-task-detail-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-jwttoken-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-login-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-nested-role-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-nested-role-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-oauth2-application-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-organization-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-organization-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-access-policy-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-activation-instance-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-activation-instance-log-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-activation-list-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-activity-stream-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-ad-hoc-command-event-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-ad-hoc-command-list-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-app-url-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-artifact-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-audit-action-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-audit-event-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-audit-rule-list-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-authenticator-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-authenticator-map-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-collection-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-collection-version-list-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-collection-version-search-list-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-dabcontent-type-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-dabpermission-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-distribution-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-entry-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-group-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-import-task-list-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-legacy-role-tag-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-oauth2-application-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-oauth2-token-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-organization-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-resource-list-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-resource-type-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-role-definition-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-role-team-assignment-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-role-user-assignment-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-search-results-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-service-role-team-assignment-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-service-role-user-assignment-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-sync-list-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-tag-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-team-access-view-set-team-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-team-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-user-access-assignment-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-user-access-view-set-user-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-user-detail-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginated-user-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginatedansible-ansible-namespace-metadata-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginatedansible-collection-remote-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginatedansible-collection-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginatedfile-file-alternate-content-source-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginatedgalaxy-login-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-paginatedgalaxy-namespace-response-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-access-policy-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-activation-update-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-authenticator-map-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-collection-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-group-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-oauth2-application-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-organization-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-resource-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-role-definition-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-sync-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-team-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-user-create-update-delete-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patched-user-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patchedansible-ansible-namespace-metadata-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patchedansible-collection-remote-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patchedfile-file-alternate-content-source-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-patchedgalaxy-namespace-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-refresh-token-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-repo-metadata-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-resource-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-resource-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-resource-type-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-definition-detail-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-definition-detail-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-definition-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-definition-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-metadata-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-team-assignment-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-team-assignment-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-user-assignment-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-role-user-assignment-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-service-role-team-assignment-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-service-role-team-assignment-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-service-role-user-assignment-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-service-role-user-assignment-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-streaming-chat-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-sync-list-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-sync-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-team-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-team-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-unpaginated-collection-version-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-user-create-update-delete-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-user-create-update-delete-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-user-detail-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-user-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/red-hat-ansible-automation-platform-user-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/pointer-liveness-2026-08-29.yml:
@@ -591,6 +594,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/red-hat-ansible-automation-platform-lifecycle.yml:
@@ -1663,6 +1669,9 @@ artifacts:
   overlays/red-hat-ansible-automation-platform-ai-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/red-hat-ansible-automation-platform-analytics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/red-hat-ansible-automation-platform-ansible-collections-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
@@ -2365,6 +2374,9 @@ artifacts:
   ? overlays/red-hat-ansible-automation-platform-pulp-ansible-api-v3-plugin-ansible-search-collection-versions-api-phrasing-overlay.yaml
   : method: generated
     evidence: declared in the artifact
+  overlays/red-hat-ansible-automation-platform-pulp-ansible-artifacts-collections-v3-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/red-hat-ansible-automation-platform-pulp-ansible-default-api-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
@@ -2536,6 +2548,9 @@ artifacts:
   overlays/red-hat-ansible-automation-platform-service-clusters-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/red-hat-ansible-automation-platform-service-index-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/red-hat-ansible-automation-platform-service-keys-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
@@ -2606,6 +2621,9 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   overlays/red-hat-ansible-automation-platform-upstream-pulps-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/red-hat-ansible-automation-platform-users-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/red-hat-ansible-automation-platform-users-roles-api-phrasing-overlay.yaml:
